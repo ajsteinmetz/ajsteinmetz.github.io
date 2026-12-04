@@ -37,9 +37,10 @@ Updated Nov 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajstein
 
 ### Research Interests
 
-- **Relativistic Spin Dynamics:** Exploring non-minimal (and nonlinear) electromagnetism (EM) in quantum mechanics utilizing the Klein-Gordon-Pauli (KGP) equation, or classically via modifying the covariant Thomas-Bargmann-Michel-Telegdi (TBMT) torque equation.
-- **Neutrino Physics:** EM mixing of neutrino flavor through transition magnetic dipole moments as a possible probe of the hierarchy problem. Exploring possible EM-induced neutrino mass splitting.
-- **Cosmic Magnetization:** Magnetized spin-polarized thermal plasmas during the electron-positron and quark-gluon-plasma (QGP) epochs as a possible origin of primordial magnetic fields (PMF).
+- **Nuclear Fusion:** Secondary burn of tritium and helium-3 in compressed deuterium fuel, and the resulting tritium balance and neutron output of deuterium-fueled inertial fusion energy (IFE). Aneutronic and advanced fuel cycles for small-scale fusion.
+- **Relativistic Spin Dynamics and Strong Fields:** Dynamics and radiation of particles with magnetic moments in strong electromagnetic (EM) fields via the Klein&ndash;Gordon&ndash;Pauli (KGP) and covariant Thomas&ndash;Bargmann&ndash;Michel&ndash;Telegdi (TBMT) equations. Also the audibility of strong gravitational waves to the human ear.
+- **Neutrino Electromagnetism:** Flavor mixing through transition magnetic dipole moments, EM-induced mass splitting, and CP violation in strong fields as probes of the neutrino mass ordering.
+- **Cosmic Magnetism:** Spin magnetization of thermal matter&ndash;antimatter plasmas in the electron&ndash;positron and quark&ndash;gluon plasma (QGP) epochs as an origin of primordial magnetic fields (PMF), and its relativistic limits in dense plasmas.
 
 ### Dissertation
 
@@ -79,7 +80,8 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 #### Works in Progress
 
-1. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2026).
+1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. In preparation for *Res. Notes AAS* (2026).
+2. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2026).
 
 ### Conference Presentations & Talks
 

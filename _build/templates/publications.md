@@ -79,5 +79,8 @@
 <% endmacro %>
 << pubtable('Peer-Reviewed Journal Articles', pubs.journal) >>
 << pubtable('Book Chapters &amp; Review Articles', pubs.chapter) >>
+<% if pubs['editor-reviewed'] %>
+<< pubtable('Editor-Reviewed Proceedings &amp; Articles', pubs['editor-reviewed']) >>
+<% endif %>
 << pubtable('Institutional &amp; Technical Reports', pubs.report, badges=false) >>
 << pubtable('Dissertation', pubs.dissertation) >>
