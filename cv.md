@@ -81,9 +81,9 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 #### Works in Progress
 
 1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. In preparation for *Res. Notes AAS* (2026).
-2. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2026).
-3. **Steinmetz, A. J.**, Rafelski, J. Exploration of secondary and spiked burn of tritium and helium-3 in deuteron plasmas. In preparation for *Proc. SPIE* (2027).
-4. **Steinmetz, A. J.** Relativistic limits on spin magnetization of dense matter-antimatter plasmas. In preparation for *Phys. Rev. D* (2027).
+2. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2027).
+3. **Steinmetz, A. J.**, Rafelski, J. Exploration of Secondary and Spiked Burn of Tritium and Helium-3 in Deuteron Plasmas. In preparation for *Proc. SPIE* (2027).
+4. **Steinmetz, A. J.** Relativistic Limits on Spin Magnetization of Dense Matter-Antimatter Plasmas. In preparation for *Phys. Rev. D* (2027).
 
 ### Conference Presentations & Talks
 
