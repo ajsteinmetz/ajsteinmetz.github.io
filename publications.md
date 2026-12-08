@@ -273,6 +273,28 @@
   </tbody>
 </table>
 
+<h4>Editor-Reviewed Proceedings &amp; Articles</h4>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Full Citation</th>
+      <th>Dimensions Badge</th>
+      <th>Altmetric Badge</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to <em>Res. Notes AAS</em> (2026).
+      </td>
+      <td>
+      </td>
+      <td>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 <h4>Institutional &amp; Technical Reports</h4>
 <table border="1">
   <thead>

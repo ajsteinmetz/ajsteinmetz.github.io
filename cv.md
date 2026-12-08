@@ -72,6 +72,10 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 2. Rafelski, J., **Steinmetz, A.**, Yang, C. T. Dynamic Flavor Mixing Through Transition Moments. *Harald Fritzsch Memorial Volume*, pp. 269&ndash;284 (2024). [10.1142/9789811292279\_0015](https://doi.org/10.1142/9789811292279_0015). [arXiv:2309.15797](https://arxiv.org/abs/2309.15797). [github:fritzsch-manuscript](https://github.com/ajsteinmetz/fritzsch-manuscript).
 3. Rafelski, J., Birrell, J., **Steinmetz, A.**, Yang, C. T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. *Universe* 9, 309 (2023). [10.3390/universe9070309](https://doi.org/10.3390/universe9070309). [arXiv:2305.09055](https://arxiv.org/abs/2305.09055). [github:a-short-survey](https://github.com/ajsteinmetz/a-short-survey).
 
+#### Editor-Reviewed Proceedings & Articles
+
+1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to *Res. Notes AAS* (2026).
+
 #### Institutional & Technical Reports
 
 1. **Steinmetz, A.** Career and Education Outcomes for Georgia Tech Physics Graduates. Internal report (School of Physics), Georgia Institute of Technology, Atlanta, GA, 2026.
@@ -80,10 +84,9 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 #### Works in Progress
 
-1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. In preparation for *Res. Notes AAS* (2026).
-2. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2027).
-3. **Steinmetz, A. J.**, Rafelski, J. Exploration of secondary and spiked burn of tritium and helium-3 in deuteron plasmas. In preparation for *Proc. SPIE* (2027).
-4. **Steinmetz, A. J.** Relativistic limits on spin magnetization of dense matter-antimatter plasmas. In preparation for *Phys. Rev. D* (2027).
+1. **Steinmetz, A. J.**, Labun, L., Formanek, M. S., Price, W., Grayson, C., Rafelski, J. Particle Dynamics and Radiation in Strong Fields: Classical and Quantum Physics. In preparation for *Eur. Phys. J. C* (2027).
+2. **Steinmetz, A. J.**, Rafelski, J. Exploration of secondary and spiked burn of tritium and helium-3 in deuteron plasmas. In preparation for *Proc. SPIE* (2027).
+3. **Steinmetz, A. J.** Relativistic limits on spin magnetization of dense matter-antimatter plasmas. In preparation for *Phys. Rev. D* (2027).
 
 ### Conference Presentations & Talks
 
