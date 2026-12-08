@@ -57,19 +57,24 @@
       </td>
 <% if badges %>
 <% set doi = h.badge_doi(p) %>
+<# No DOI or arXiv ID yet (e.g. a submitted work): leave the badge cells empty #>
       <td>
+<% if doi %>
         <div class="badge-box">
           <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="<< doi >>"></span>
         </div>
+<% endif %>
       </td>
       <td>
-        <div class="badge-box">
 <% if p.altmetric_id is defined %>
+        <div class="badge-box">
           <div class="altmetric-embed donut-badge" data-altmetric-id="<< p.altmetric_id >>"></div>
-<% else %>
-          <div class="altmetric-embed donut-badge" data-doi="<< doi >>"></div>
-<% endif %>
         </div>
+<% elif doi %>
+        <div class="badge-box">
+          <div class="altmetric-embed donut-badge" data-doi="<< doi >>"></div>
+        </div>
+<% endif %>
       </td>
 <% endif %>
     </tr>
