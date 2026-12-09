@@ -74,7 +74,7 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 #### Editor-Reviewed Proceedings & Articles
 
-1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to *Res. Notes AAS* (2026).
+1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to *Res. Notes AAS* (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
 
 #### Institutional & Technical Reports
 
