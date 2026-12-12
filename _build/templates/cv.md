@@ -54,10 +54,10 @@ Citations = << profile.metrics.citations >>; h-index = << profile.metrics.h_inde
 <% endfor %>
 <% endmacro %>
 << publist('Peer-Reviewed Journal Articles', pubs.journal) >>
-<< publist('Book Chapters & Review Articles', pubs.chapter) >>
 <% if pubs['editor-reviewed'] %>
 << publist('Editor-Reviewed Proceedings & Articles', pubs['editor-reviewed']) >>
 <% endif %>
+<< publist('Book Chapters & Review Articles', pubs.chapter) >>
 << publist('Institutional & Technical Reports', pubs.report) >>
 << publist('Works in Progress', pubs['in-prep']) >>
 ### Conference Presentations & Talks
