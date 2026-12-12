@@ -94,7 +94,7 @@
     </tr>
     <tr>
       <td>
-        Rafelski, J., <strong>Steinmetz, A.</strong>, Yang, C. T. Dynamic fermion flavor mixing through transition dipole moments. <em>Int. J. Mod. Phys. A</em> 38, 2350163 (2023). <a href="https://doi.org/10.1142/S0217751X23501634">10.1142/S0217751X23501634</a>. <a href="https://arxiv.org/abs/2309.15797">arXiv:2309.15797</a>. <a href="https://github.com/ajsteinmetz/neutrino-transition-moments">github:neutrino-transition-moments</a>.
+        Rafelski, J., <strong>Steinmetz, A.</strong>, Yang, C. T. Dynamic fermion flavor mixing through transition dipole moments. <em>Int. J. Mod. Phys. A</em> 38, 2350163 (2023). <a href="https://doi.org/10.1142/S0217751X23501634">10.1142/S0217751X23501634</a>. <a href="https://arxiv.org/abs/2309.15797">arXiv:2309.15797</a>. <a href="https://github.com/ajsteinmetz/neutrino-transition-moments">github:neutrino-transition-moments</a>. Also published as "Dynamic Flavor Mixing Through Transition Moments" in <em>Harald Fritzsch Memorial Volume</em>, pp. 269&ndash;284 (2024). <a href="https://doi.org/10.1142/9789811292279_0015">10.1142/9789811292279_0015</a>. <a href="https://github.com/ajsteinmetz/fritzsch-manuscript">github:fritzsch-manuscript</a>.
       </td>
       <td>
         <div class="badge-box">
@@ -215,6 +215,34 @@
   </tbody>
 </table>
 
+<h4>Editor-Reviewed Proceedings &amp; Articles</h4>
+<table border="1">
+  <thead>
+    <tr>
+      <th>Full Citation</th>
+      <th>Dimensions Badge</th>
+      <th>Altmetric Badge</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>
+        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to <em>Res. Notes AAS</em> (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
+      </td>
+      <td>
+        <div class="badge-box">
+          <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="10.48550/arXiv.2612.12380"></span>
+        </div>
+      </td>
+      <td>
+        <div class="badge-box">
+          <div class="altmetric-embed donut-badge" data-doi="10.48550/arXiv.2612.12380"></div>
+        </div>
+      </td>
+    </tr>
+  </tbody>
+</table>
+
 <h4>Book Chapters &amp; Review Articles</h4>
 <table border="1">
   <thead>
@@ -242,21 +270,6 @@
     </tr>
     <tr>
       <td>
-        Rafelski, J., <strong>Steinmetz, A.</strong>, Yang, C. T. Dynamic Flavor Mixing Through Transition Moments. <em>Harald Fritzsch Memorial Volume</em>, pp. 269&ndash;284 (2024). <a href="https://doi.org/10.1142/9789811292279_0015">10.1142/9789811292279_0015</a>. <a href="https://arxiv.org/abs/2309.15797">arXiv:2309.15797</a>. <a href="https://github.com/ajsteinmetz/fritzsch-manuscript">github:fritzsch-manuscript</a>.
-      </td>
-      <td>
-        <div class="badge-box">
-          <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="10.1142/9789811292279_0015"></span>
-        </div>
-      </td>
-      <td>
-        <div class="badge-box">
-          <div class="altmetric-embed donut-badge" data-doi="10.1142/9789811292279_0015"></div>
-        </div>
-      </td>
-    </tr>
-    <tr>
-      <td>
         Rafelski, J., Birrell, J., <strong>Steinmetz, A.</strong>, Yang, C. T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. <em>Universe</em> 9, 309 (2023). <a href="https://doi.org/10.3390/universe9070309">10.3390/universe9070309</a>. <a href="https://arxiv.org/abs/2305.09055">arXiv:2305.09055</a>. <a href="https://github.com/ajsteinmetz/a-short-survey">github:a-short-survey</a>.
       </td>
       <td>
@@ -267,34 +280,6 @@
       <td>
         <div class="badge-box">
           <div class="altmetric-embed donut-badge" data-altmetric-id="148440866"></div>
-        </div>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Editor-Reviewed Proceedings &amp; Articles</h4>
-<table border="1">
-  <thead>
-    <tr>
-      <th>Full Citation</th>
-      <th>Dimensions Badge</th>
-      <th>Altmetric Badge</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to <em>Res. Notes AAS</em> (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
-      </td>
-      <td>
-        <div class="badge-box">
-          <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="10.48550/arXiv.2612.12380"></span>
-        </div>
-      </td>
-      <td>
-        <div class="badge-box">
-          <div class="altmetric-embed donut-badge" data-doi="10.48550/arXiv.2612.12380"></div>
         </div>
       </td>
     </tr>
