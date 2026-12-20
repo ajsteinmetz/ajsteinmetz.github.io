@@ -37,10 +37,10 @@ Updated Nov 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajstein
 
 ### Research Interests
 
-- **Nuclear Fusion:** Secondary burn of tritium and helium-3 in compressed deuterium fuel, and the resulting tritium balance and neutron output of deuterium-fueled inertial fusion energy (IFE). Aneutronic and advanced fuel cycles for small-scale fusion.
-- **Relativistic Spin Dynamics and Strong Fields:** Dynamics and radiation of particles with magnetic moments in strong electromagnetic (EM) fields via the Klein&ndash;Gordon&ndash;Pauli (KGP) and covariant Thomas&ndash;Bargmann&ndash;Michel&ndash;Telegdi (TBMT) equations. Also the audibility of strong gravitational waves to the human ear.
-- **Neutrino Electromagnetism:** Flavor mixing through transition magnetic dipole moments, EM-induced mass splitting, and CP violation in strong fields as probes of the neutrino mass ordering.
-- **Cosmic Magnetism:** Spin magnetization of thermal matter&ndash;antimatter plasmas in the electron&ndash;positron and quark&ndash;gluon plasma (QGP) epochs as an origin of primordial magnetic fields (PMF), and its relativistic limits in dense plasmas.
+- **Nuclear Fusion:** Compressed inertial fusion energy (IFE), and the resulting particle balance and neutron output. Study of aneutronic and advanced fuel cycles for small-scale fusion.
+- **Relativistic Spin Dynamics and Strong Fields:** Dynamics and radiation of classical and quantum particles in strong fields.
+- **Neutrino Electromagnetism:** Flavor mixing in electromagnetic (EM) fields and CP violation.
+- **Cosmic Magnetism:** Spin magnetization of thermal matter&ndash;antimatter plasmas, such as quark&ndash;gluon plasma (QGP), and the study of primordial magnetic fields (PMF).
 
 ### Dissertation
 
