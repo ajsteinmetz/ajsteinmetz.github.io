@@ -68,9 +68,9 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 #### Editor-Reviewed Proceedings & Articles
 
-1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to *Res. Notes AAS* (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
+1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. *Res. Notes AAS*, in press (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
 
-#### Book Chapters & Review Articles
+#### Review Articles
 
 1. Rafelski, J., Birrell, J., Grayson, C., **Steinmetz, A.**, Yang, C. T. Quarks to Cosmos: Particles and plasma in cosmological evolution. *Eur. Phys. J. Spec. Top.* 234, 1125&ndash;1329 (2025). [10.1140/epjs/s11734-025-01470-w](https://doi.org/10.1140/epjs/s11734-025-01470-w). [arXiv:2409.19031](https://arxiv.org/abs/2409.19031). [github:thesis-collab-project](https://github.com/ajsteinmetz/thesis-collab-project).
 2. Rafelski, J., Birrell, J., **Steinmetz, A.**, Yang, C. T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. *Universe* 9, 309 (2023). [10.3390/universe9070309](https://doi.org/10.3390/universe9070309). [arXiv:2305.09055](https://arxiv.org/abs/2305.09055). [github:a-short-survey](https://github.com/ajsteinmetz/a-short-survey).
@@ -117,8 +117,9 @@ In addition, I have closely collaborated on preparing research and academic talk
 
 1. PI. Fusion-product burn in compressed deuterium fuel, toward tritium-lean inertial fusion energy. Seed Grant, School of Physics, Georgia Institute of Technology, $11,355 (2026&ndash;2027).
 2. Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, $21,250 (2026&ndash;2027).
-3. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
-4. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
+3. ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT access for research team (2026&ndash;2027). [Link](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers).
+4. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
+5. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
 
 ### Teaching Experience (as Instructor-of-Record)<sup>e</sup>
 
