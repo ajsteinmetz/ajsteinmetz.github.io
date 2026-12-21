@@ -117,8 +117,9 @@ In addition, I have closely collaborated on preparing research and academic talk
 
 1. PI. Fusion-product burn in compressed deuterium fuel, toward tritium-lean inertial fusion energy. Seed Grant, School of Physics, Georgia Institute of Technology, $11,355 (2026&ndash;2027).
 2. Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, $21,250 (2026&ndash;2027).
-3. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
-4. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
+3. ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT access for research team (2026&ndash;2027). [Link](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers).
+4. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
+5. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
 
 ### Teaching Experience (as Instructor-of-Record)<sup>e</sup>
 
