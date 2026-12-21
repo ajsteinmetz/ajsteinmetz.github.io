@@ -243,7 +243,7 @@
   </tbody>
 </table>
 
-<h4>Book Chapters &amp; Review Articles</h4>
+<h4>Review Articles</h4>
 <table border="1">
   <thead>
     <tr>

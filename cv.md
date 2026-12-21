@@ -70,7 +70,7 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. *Res. Notes AAS*, in press (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
 
-#### Book Chapters & Review Articles
+#### Review Articles
 
 1. Rafelski, J., Birrell, J., Grayson, C., **Steinmetz, A.**, Yang, C. T. Quarks to Cosmos: Particles and plasma in cosmological evolution. *Eur. Phys. J. Spec. Top.* 234, 1125&ndash;1329 (2025). [10.1140/epjs/s11734-025-01470-w](https://doi.org/10.1140/epjs/s11734-025-01470-w). [arXiv:2409.19031](https://arxiv.org/abs/2409.19031). [github:thesis-collab-project](https://github.com/ajsteinmetz/thesis-collab-project).
 2. Rafelski, J., Birrell, J., **Steinmetz, A.**, Yang, C. T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. *Universe* 9, 309 (2023). [10.3390/universe9070309](https://doi.org/10.3390/universe9070309). [arXiv:2305.09055](https://arxiv.org/abs/2305.09055). [github:a-short-survey](https://github.com/ajsteinmetz/a-short-survey).
