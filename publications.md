@@ -227,7 +227,7 @@
   <tbody>
     <tr>
       <td>
-        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. Submitted to <em>Res. Notes AAS</em> (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
+        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. <em>Res. Notes AAS</em>, in press (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
       </td>
       <td>
         <div class="badge-box">
