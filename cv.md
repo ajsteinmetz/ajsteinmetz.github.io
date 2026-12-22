@@ -108,7 +108,7 @@ Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see 
 #### Project Grants
 
 1. PI. Fusion-product burn in compressed deuterium fuel, toward tritium-lean inertial fusion energy. Seed Grant, School of Physics, Georgia Institute of Technology, $11,355 (2026&ndash;2027).
-2. Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, $21,250 (2026&ndash;2027).
+2. Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, $21,250 (2026&ndash;2027). [Link](https://ctl.gatech.edu/groups/provost-teaching-and-learning-initiatives/).
 
 #### Awards & Other Support
 
@@ -161,15 +161,16 @@ Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see 
 - Member, Academic Faculty Advisory Council (AFAC), College of Sciences, GT (2026&ndash;present)
 - Member, Academic Program Committee, School of Physics, GT (2026&ndash;present)
 - Member, Undergraduate Advising and Assessment Committee, School of Physics, GT (2026&ndash;present)
+- Faculty representative, College of Sciences Explore Open House, GT (2026)
 - Author, *Career and Education Outcomes for Georgia Tech Physics Graduates*, internal report, School of Physics, GT (2026)
 - Author, *Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT/HEBUT*, curricular and equipment proposal ($36,000 requested), UA (2025)
+- Organizer, Undergraduate Journal Club, ACT/HEBUT (2025)
 - Member, Faculty Search Committee(s), Department of Physics, UA (2024&ndash;2025)
+- Member, Cross College Faculty Forum (CCFF), ACT/HEBUT (2024&ndash;2025)
 
 #### Professional Service & Membership
 - Fellow, Career Mentoring Fellows Program, APS (2025&ndash;present)
-- Organizer, Undergraduate Journal Club, ACT/HEBUT (2025)
 - Member, American Physical Society (APS) (2025&ndash;present)
-- Member, Cross College Faculty Forum (CCFF), ACT/HEBUT (2024&ndash;2025)
 - Reviewer for *Physical Review Letters*, *Physical Review D*, *Physical Review Research*, *European Physical Journal Plus*, *Modern Physics Letters A*, *International Journal of Modern Physics A*, *Frontiers in Physics*, and *ICPMS 2025*.
 
 #### Laboratory Safety Certifications
@@ -180,7 +181,6 @@ Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see 
 #### Public Outreach
 - **Steinmetz, A.** From the Big Bang to Your Backyard. *Johns Creek High School Astronomy Club*, Johns Creek, GA, November 11, 2026. Invited talk. [10.5281/zenodo.24146669](https://doi.org/10.5281/zenodo.24146669).
 - Volunteer, Astronomy Club public nights, GT (2026&ndash;present)
-- Faculty representative, College of Sciences Explore Open House, GT (2026)
 - *Persistent Illusion*, blog on physics and mathematics (2024&ndash;present). [Link](https://ajsteinmetz.github.io/).
 
 ### External & Institutional Press
