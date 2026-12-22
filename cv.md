@@ -88,7 +88,7 @@ Citations = 155; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 #### Research Talks
 
-1. **Steinmetz, A.** Can spin magnetization seed cosmic magnetic fields? Relativistic limits from the quark-gluon plasma to electron-positron annihilation. *APS Global Physics Summit 2027*, Atlanta, GA, April 13, 2027. Accepted.
+1. **Steinmetz, A. J.** Can spin magnetization seed cosmic magnetic fields? Relativistic limits from the quark-gluon plasma to electron-positron annihilation. *APS Global Physics Summit 2027*, Atlanta, GA, April 13, 2027. Accepted.
 2. **Steinmetz, A.** Modern topics in relativistic spin dynamics and magnetism. *Ph.D. Dissertation Defense*, University of Arizona, Tucson, AZ, October 27, 2023. [10.5281/zenodo.23873357](https://doi.org/10.5281/zenodo.23873357).
 3. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Primordial Cosmic Magnetism. *SMT 30th Anniversary Steward Observatory Symposium*, University of Arizona, Tucson, AZ, September 22, 2023. [10.13140/RG.2.2.19213.24806](https://doi.org/10.13140/RG.2.2.19213.24806).
 4. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. *ELI-Beamlines Strong Fields Frontiers*, The Extreme Light Infrastructure ERIC, Prague, Czech Republic, June 13, 2023. [10.13140/RG.2.2.32635.02087](https://doi.org/10.13140/RG.2.2.32635.02087).
