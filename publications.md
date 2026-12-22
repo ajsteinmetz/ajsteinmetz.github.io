@@ -37,7 +37,7 @@
 
 <p>🔗 All public work is freely available on <a href="https://arxiv.org/a/steinmetz_a_1.html">arXiv</a>. See also <a href="https://scholar.google.com/citations?user=fJBK1GIAAAAJ">Google Scholar</a> and <a href="https://inspirehep.net/authors/1796313">INSPIRE-HEP</a>.</p>
 
-<h4>Peer-Reviewed Journal Articles</h4>
+<h4>Journal Articles (Peer-Reviewed)</h4>
 <table border="1">
   <thead>
     <tr>
@@ -215,35 +215,7 @@
   </tbody>
 </table>
 
-<h4>Editor-Reviewed Proceedings &amp; Articles</h4>
-<table border="1">
-  <thead>
-    <tr>
-      <th>Full Citation</th>
-      <th>Dimensions Badge</th>
-      <th>Altmetric Badge</th>
-    </tr>
-  </thead>
-  <tbody>
-    <tr>
-      <td>
-        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. <em>Res. Notes AAS</em>, in press (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
-      </td>
-      <td>
-        <div class="badge-box">
-          <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="10.48550/arXiv.2612.12380"></span>
-        </div>
-      </td>
-      <td>
-        <div class="badge-box">
-          <div class="altmetric-embed donut-badge" data-doi="10.48550/arXiv.2612.12380"></div>
-        </div>
-      </td>
-    </tr>
-  </tbody>
-</table>
-
-<h4>Review Articles</h4>
+<h4>Review Articles (Peer-Reviewed)</h4>
 <table border="1">
   <thead>
     <tr>
@@ -286,27 +258,38 @@
   </tbody>
 </table>
 
-<h4>Institutional &amp; Technical Reports</h4>
+<h4>Proceedings, Notes &amp; Technical Reports</h4>
 <table border="1">
   <thead>
     <tr>
       <th>Full Citation</th>
+      <th>Dimensions Badge</th>
+      <th>Altmetric Badge</th>
     </tr>
   </thead>
   <tbody>
     <tr>
       <td>
-        <strong>Steinmetz, A.</strong> Career and Education Outcomes for Georgia Tech Physics Graduates. Internal report (School of Physics), Georgia Institute of Technology, Atlanta, GA, 2026.
+        <strong>Steinmetz, A. J.</strong> Could You Hear a Compact-Binary Merger? An Audibility Map. <em>Res. Notes AAS</em>, in press (2026). <a href="https://arxiv.org/abs/2612.12380">arXiv:2612.12380</a>.
       </td>
-    </tr>
-    <tr>
       <td>
-        <strong>Steinmetz, A.</strong> Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT/HEBUT. Internal report (curricular and equipment proposal; $36,000), University of Arizona, Tucson, AZ, 2025.
+        <div class="badge-box">
+          <span class="__dimensions_badge_embed__ small-dimensions-badge" data-doi="10.48550/arXiv.2612.12380"></span>
+        </div>
+      </td>
+      <td>
+        <div class="badge-box">
+          <div class="altmetric-embed donut-badge" data-doi="10.48550/arXiv.2612.12380"></div>
+        </div>
       </td>
     </tr>
     <tr>
       <td>
         ATLAS Collaboration (coauthor: <strong>Steinmetz, A.</strong>). Large Eta Task Force Report. ATL-UPGRADE-INT-2015-001, CERN, Geneva, Switzerland, 2015. <a href="https://cds.cern.ch/record/2020591">https://cds.cern.ch/record/2020591</a>.
+      </td>
+      <td>
+      </td>
+      <td>
       </td>
     </tr>
   </tbody>
