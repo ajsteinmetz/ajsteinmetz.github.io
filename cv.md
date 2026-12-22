@@ -2,22 +2,24 @@
 
 ### Andrew James Steinmetz, Ph.D.
 
-Updated Nov 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajsteinmetz/raw/main/cv_ajsteinmetz.pdf)
+Updated Dec 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajsteinmetz/raw/main/cv_ajsteinmetz.pdf)
 
-- **Email:** <a href="mailto:ajsteinmetz511@gmail.com">ajsteinmetz511@gmail.com</a>
+- **Email:** <a href="mailto:ajsteinmetz@gatech.edu">ajsteinmetz@gatech.edu</a>
 - **Website:** [https://ajsteinmetz.github.io/](https://ajsteinmetz.github.io/)
 - **ORCID:** [![ORCID](https://orcid.org/sites/default/files/images/orcid_16x16.png)](https://orcid.org/0000-0001-5474-2649)&nbsp;[0000-0001-5474-2649](https://orcid.org/0000-0001-5474-2649)
 
-### Employment
+### Academic Appointments
 
 | Position Title               | Department                     | Institution                     | Dates                   |
 |------------------------------|--------------------------------|---------------------------------|-------------------------|
 | Academic Professional        | School of Physics              | Georgia Institute of Technology | Jan 2026&ndash;present  |
-| Global Professor<sup>a</sup> | Arizona College of Technology  | Hebei University of Technology  | Feb 2024&ndash;Jun 2025 |
-| Global Professor<sup>a</sup> | Department of Physics          | University of Arizona           | Nov 2023&ndash;Jun 2025 |
+| Associate<sup>a</sup>        | Department of Physics          | University of Arizona           | Jul 2025&ndash;present  |
+| Global Professor<sup>b</sup> | Arizona College of Technology  | Hebei University of Technology  | Feb 2024&ndash;Jun 2025 |
+| Global Professor<sup>b</sup> | Department of Physics          | University of Arizona           | Nov 2023&ndash;Jun 2025 |
 | Adjunct Faculty              | Physics & Astronomy Department | Pima Community College          | Jun 2020&ndash;Dec 2023 |
 
 <ol type="a" start="1">
+  <li>Designated Campus Colleague (unpaid affiliation)</li>
   <li>Joint international faculty appointment</li>
 </ol>
 
@@ -25,11 +27,11 @@ Updated Nov 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajstein
 
 | Degree | Field                | Institution                         | Dates    |
 |--------|----------------------|-------------------------------------|----------|
-| Ph.D.  | Physics              | University of Arizona<sup>b,c</sup> | Dec 2023 |
-| B.S.   | Physics              | University of Arizona<sup>d</sup>   | May 2014 |
+| Ph.D.  | Physics              | University of Arizona<sup>c,d</sup> | Dec 2023 |
+| B.S.   | Physics              | University of Arizona<sup>e</sup>   | May 2014 |
 | B.S.   | Chemical Engineering | University of Arizona               | May 2014 |
 
-<ol type="a" start="2">
+<ol type="a" start="3">
   <li>Graduate Teaching Assistant, Dept. of Physics, Dept. of Chem. & Biochem., University of Arizona (2017&ndash;2023)</li>
   <li>Graduate Research Assistant, Dept. of Physics, University of Arizona (2015&ndash;2017)</li>
   <li>Research Technician (postbaccalaureate), ATLAS Collaboration, Dept. of Physics, University of Arizona (2014)</li>
@@ -50,9 +52,9 @@ Updated Nov 2026 - [Download CV (PDF)](https://github.com/ajsteinmetz/cv-ajstein
 
 ### Publications
 
-Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citations?user=fJBK1GIAAAAJ), Nov 2026). See also [INSPIRE-HEP](https://inspirehep.net/authors/1796313) and [arXiv](https://arxiv.org/a/steinmetz_a_1.html).
+Citations = 155; h-index = 8 ([Google Scholar](https://scholar.google.com/citations?user=fJBK1GIAAAAJ), Dec 2026). See also [INSPIRE-HEP](https://inspirehep.net/authors/1796313) and [arXiv](https://arxiv.org/a/steinmetz_a_1.html).
 
-#### Peer-Reviewed Journal Articles
+#### Journal Articles (Peer-Reviewed)
 
 1. Rafelski, J., **Steinmetz, A. J.** Science of Nuclear Fusion: Insights and Ideas. *Particles* 9, 94 (2026). [10.3390/particles9040094](https://doi.org/10.3390/particles9040094). [arXiv:2609.01366](https://arxiv.org/abs/2609.01366). [github:fusion-insights](https://github.com/ajsteinmetz/fusion-insights).
 2. **Steinmetz, A.**, Rafelski, J. Short note on spin magnetization in QGP. *Eur. Phys. J. Spec. Top.* 234, 2919&ndash;2929 (2025). [10.1140/epjs/s11734-025-01625-9](https://doi.org/10.1140/epjs/s11734-025-01625-9). [arXiv:2502.05052](https://arxiv.org/abs/2502.05052). [github:short-note-qgp](https://github.com/ajsteinmetz/short-note-qgp).
@@ -66,20 +68,15 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 10. Formanek, M., Evans, S., Rafelski, J., **Steinmetz, A.**, Yang, C. T. Strong fields and neutral particle magnetic moment dynamics. *Plasma Phys. Control. Fusion* 60, 074006 (2018). [10.1088/1361-6587/aac06a](https://doi.org/10.1088/1361-6587/aac06a). [arXiv:1712.07698](https://arxiv.org/abs/1712.07698).
 11. Rafelski, J., Formanek, M., **Steinmetz, A.** Relativistic dynamics of point magnetic moment. *Eur. Phys. J. C* 78, 6 (2018). [10.1140/epjc/s10052-017-5493-2](https://doi.org/10.1140/epjc/s10052-017-5493-2). [arXiv:1712.01825](https://arxiv.org/abs/1712.01825).
 
-#### Editor-Reviewed Proceedings & Articles
-
-1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. *Res. Notes AAS*, in press (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
-
-#### Review Articles
+#### Review Articles (Peer-Reviewed)
 
 1. Rafelski, J., Birrell, J., Grayson, C., **Steinmetz, A.**, Yang, C. T. Quarks to Cosmos: Particles and plasma in cosmological evolution. *Eur. Phys. J. Spec. Top.* 234, 1125&ndash;1329 (2025). [10.1140/epjs/s11734-025-01470-w](https://doi.org/10.1140/epjs/s11734-025-01470-w). [arXiv:2409.19031](https://arxiv.org/abs/2409.19031). [github:thesis-collab-project](https://github.com/ajsteinmetz/thesis-collab-project).
 2. Rafelski, J., Birrell, J., **Steinmetz, A.**, Yang, C. T. A Short Survey of Matter-Antimatter Evolution in the Primordial Universe. *Universe* 9, 309 (2023). [10.3390/universe9070309](https://doi.org/10.3390/universe9070309). [arXiv:2305.09055](https://arxiv.org/abs/2305.09055). [github:a-short-survey](https://github.com/ajsteinmetz/a-short-survey).
 
-#### Institutional & Technical Reports
+#### Proceedings, Notes & Technical Reports
 
-1. **Steinmetz, A.** Career and Education Outcomes for Georgia Tech Physics Graduates. Internal report (School of Physics), Georgia Institute of Technology, Atlanta, GA, 2026.
-2. **Steinmetz, A.** Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT/HEBUT. Internal report (curricular and equipment proposal; $36,000), University of Arizona, Tucson, AZ, 2025.
-3. ATLAS Collaboration (coauthor: **Steinmetz, A.**). Large Eta Task Force Report. ATL-UPGRADE-INT-2015-001, CERN, Geneva, Switzerland, 2015. [https://cds.cern.ch/record/2020591](https://cds.cern.ch/record/2020591).
+1. **Steinmetz, A. J.** Could You Hear a Compact-Binary Merger? An Audibility Map. *Res. Notes AAS*, in press (2026). [arXiv:2612.12380](https://arxiv.org/abs/2612.12380).
+2. ATLAS Collaboration (coauthor: **Steinmetz, A.**). Large Eta Task Force Report. ATL-UPGRADE-INT-2015-001, CERN, Geneva, Switzerland, 2015. [https://cds.cern.ch/record/2020591](https://cds.cern.ch/record/2020591).
 
 #### Works in Progress
 
@@ -89,39 +86,38 @@ Citations = 152; h-index = 8 ([Google Scholar](https://scholar.google.com/citati
 
 ### Conference Presentations & Talks
 
-#### Talks Presented by Steinmetz, A.
+#### Research Talks
 
-1. **Steinmetz, A.** From the Big Bang to Your Backyard. *Johns Creek High School Astronomy Club*, Johns Creek, GA, November 11, 2026. Invited outreach talk. [10.5281/zenodo.24146669](https://doi.org/10.5281/zenodo.24146669).
-2. **Steinmetz, A.** Impact of AI on Education and Professional Careers. *GRIT*, Tampa, FL, October 16, 2025. Invited talk (honorarium). [10.13140/RG.2.2.28318.60486](https://doi.org/10.13140/RG.2.2.28318.60486).
-3. **Steinmetz, A.** Physics Lab, Journal Club, and AI Tools. *Cross College Faculty Forum (CCFF)*, Arizona College of Technology, Hebei University of Technology, Tianjin, China, April 11, 2025.
-4. **Steinmetz, A.** UA-HEBUT Pedagogical Adventures. *Cross College Faculty Forum (CCFF)*, Arizona College of Technology, Hebei University of Technology, Tianjin, China, November 15, 2024.
-5. **Steinmetz, A.** Modern topics in relativistic spin dynamics and magnetism. *Ph.D. Dissertation Defense*, University of Arizona, Tucson, AZ, October 27, 2023. [10.5281/zenodo.23873357](https://doi.org/10.5281/zenodo.23873357).
-6. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Primordial Cosmic Magnetism. *SMT 30th Anniversary Steward Observatory Symposium*, University of Arizona, Tucson, AZ, September 22, 2023. [10.13140/RG.2.2.19213.24806](https://doi.org/10.13140/RG.2.2.19213.24806).
-7. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. *ELI-Beamlines Strong Fields Frontiers*, The Extreme Light Infrastructure ERIC, Prague, Czech Republic, June 13, 2023. [10.13140/RG.2.2.32635.02087](https://doi.org/10.13140/RG.2.2.32635.02087).
-8. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. *Margaret Island Symposium on Particles & Plasmas (PP2023)*, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, June 8, 2023. [10.13140/RG.2.2.29279.57762](https://doi.org/10.13140/RG.2.2.29279.57762).
-9. **Steinmetz, A.** Relativistic Two-Body Quantum Mechanics. University of Arizona, Tucson, AZ, March 2017.
+1. **Steinmetz, A.** Can spin magnetization seed cosmic magnetic fields? Relativistic limits from the quark-gluon plasma to electron-positron annihilation. *APS Global Physics Summit 2027*, Atlanta, GA, April 13, 2027. Accepted.
+2. **Steinmetz, A.** Modern topics in relativistic spin dynamics and magnetism. *Ph.D. Dissertation Defense*, University of Arizona, Tucson, AZ, October 27, 2023. [10.5281/zenodo.23873357](https://doi.org/10.5281/zenodo.23873357).
+3. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Primordial Cosmic Magnetism. *SMT 30th Anniversary Steward Observatory Symposium*, University of Arizona, Tucson, AZ, September 22, 2023. [10.13140/RG.2.2.19213.24806](https://doi.org/10.13140/RG.2.2.19213.24806).
+4. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. *ELI-Beamlines Strong Fields Frontiers*, The Extreme Light Infrastructure ERIC, Prague, Czech Republic, June 13, 2023. [10.13140/RG.2.2.32635.02087](https://doi.org/10.13140/RG.2.2.32635.02087).
+5. **Steinmetz, A.**, Yang, C. T., Rafelski, J. Magnetism in the Cosmic Plasma Epoch. *Margaret Island Symposium on Particles & Plasmas (PP2023)*, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, June 8, 2023. [10.13140/RG.2.2.29279.57762](https://doi.org/10.13140/RG.2.2.29279.57762).
+6. **Steinmetz, A.** Relativistic Two-Body Quantum Mechanics. University of Arizona, Tucson, AZ, March 2017.
 
-#### Talks Co-Prepared by Steinmetz, A. (Presented by Others)
+#### Education Talks
 
-1. Rafelski, J. (presenter), Yang, C. T., **Steinmetz, A.** Non-Stationary Quark-gluon Plasma in the Universe. *Hungarian-German WE-Heraeus Seminar*, Goerlitz & HZDR Dresden, Germany, June 24, 2025. [10.13140/RG.2.2.21726.75844](https://doi.org/10.13140/RG.2.2.21726.75844).
-2. Rafelski, J. (presenter), Yang, C. T., **Steinmetz, A.** Thermal Non-equilibrium and Quark-gluon Plasma. *Joint European Thermodynamics Conference (JETC 2025)*, Belgrade, Serbia, May 28, 2025. [10.13140/RG.2.2.25443.05922](https://doi.org/10.13140/RG.2.2.25443.05922).
-3. Rafelski, J. (presenter), Birrell, J., Grayson, C., **Steinmetz, A.**, Yang, C. T., Foster, S. Quarks to Cosmos: Particles and Plasma in Cosmological Evolution. *16th Conference on Quark Confinement and the Hadron Spectrum (QCHSC 2024)*, University of Adelaide, Cairns, Australia, August 9, 2024. [10.13140/RG.2.2.19642.30407](https://doi.org/10.13140/RG.2.2.19642.30407).
-4. Rafelski, J. (presenter), Yang, C. T., Birrell, J., Grayson, C., Foster, S., **Steinmetz, A.** Particles & Plasmas in the First Hour of the Universe. *Particles & Plasmas Symposium (PP2024)*, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, June 11, 2024. [10.13140/RG.2.2.22997.74727](https://doi.org/10.13140/RG.2.2.22997.74727).
-5. Rafelski, J. (presenter), **Steinmetz, A.** Space-time, Acceleration and Matter. The Extreme Light Infrastructure ERIC, Prague, Czech Republic, December 2022. [10.13140/RG.2.2.25933.76001](https://doi.org/10.13140/RG.2.2.25933.76001).
-6. Rafelski, J. (presenter), Yang, C. T., Birrell, J., Grayson, C., **Steinmetz, A.** Particles and Plasmas in the Universe. *22nd Zim&#225;nyi School Winter Workshop on Heavy Ion Physics*, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, December 2022. [10.13140/RG.2.2.27611.48160](https://doi.org/10.13140/RG.2.2.27611.48160).
-7. Rafelski, J. (presenter), **Steinmetz, A.** Strong Field Physics: Report on Frankfurt School and Current Arizona Effort. *Margaret Island Symposium on Particles & Plasmas (PP2022)*, HUN-REN Wigner Research Centre for Physics, Budapest, Hungary, May 17, 2022. [10.13140/RG.2.2.13363.13600](https://doi.org/10.13140/RG.2.2.13363.13600).
+1. **Steinmetz, A.** Impact of AI on Education and Professional Careers. *GRIT*, Tampa, FL, October 16, 2025. Invited talk (honorarium). [10.13140/RG.2.2.28318.60486](https://doi.org/10.13140/RG.2.2.28318.60486).
+2. **Steinmetz, A.** Physics Lab, Journal Club, and AI Tools. *Cross College Faculty Forum (CCFF)*, Arizona College of Technology, Hebei University of Technology, Tianjin, China, April 11, 2025.
+3. **Steinmetz, A.** UA-HEBUT Pedagogical Adventures. *Cross College Faculty Forum (CCFF)*, Arizona College of Technology, Hebei University of Technology, Tianjin, China, November 15, 2024.
 
-In addition, I have closely collaborated on preparing research and academic talks delivered at the following conferences/institutes: Deutsche Elektronen-Synchrotron/DESY (2024), Margaret Island Symposium on Particles & Plasmas (PP2023), Polish Academy of Sciences at Warsaw University (2023), XI International Conference on New Frontiers in Physics (ICNFP 2022), University of Arizona (2022), Hungarian Academy of Sciences (2022), Institute of Theoretical Physics Uniwersytet Wroc&#322;awski (2022), 21st Zim&#225;nyi School Winter Workshop on Heavy Ion Physics (2021), 4th LeCosPA Symposium (2021).
+Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see the [full list of talks](https://ajsteinmetz.github.io/talks.html).
 
 ### Grants & Awards
 
+#### Project Grants
+
 1. PI. Fusion-product burn in compressed deuterium fuel, toward tritium-lean inertial fusion energy. Seed Grant, School of Physics, Georgia Institute of Technology, $11,355 (2026&ndash;2027).
 2. Team member (lab design advisor); PI: Sell, P. Creating an Introductory Astronomy Course. Provost Teaching and Learning Initiative Grant, Georgia Institute of Technology, $21,250 (2026&ndash;2027).
-3. ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT access for research team (2026&ndash;2027). [Link](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers).
-4. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
-5. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
 
-### Teaching Experience (as Instructor-of-Record)<sup>e</sup>
+#### Awards & Other Support
+
+1. ChatGPT for Academic Researchers Grant, OpenAI, in-kind ChatGPT Plus access (2026&ndash;2027). [Link](https://help.openai.com/en/articles/20001406-chatgpt-for-academic-researchers).
+2. Young Researcher Meeting Grant, European Physical Journal (EPJ), Springer-Verlag, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary (2023).
+3. Fanfare Graduate Travel Award, University of Arizona, travel to *Margaret Island Symposium on Particles & Plasmas (PP2023)*, Budapest, Hungary, and *ELI-Beamlines Strong Fields Frontiers*, Prague, Czech Republic (2023).
+
+
+### Teaching Experience (as Instructor-of-Record)<sup>f</sup>
 
 **Key:** GT (Georgia Tech), UA (University of Arizona), ACT (Arizona College of Technology, Hebei University of Technology), PCC (Pima Community College)
 
@@ -135,14 +131,14 @@ In addition, I have closely collaborated on preparing research and academic talk
 | PHYS 371    | Quantum Theory                           | In-person       | 1             | 75            | UA/ACT      | Spring 2025 |
 | PHYS 381    | Methods in Exp. Physics I                | In-person       | 2             | 67            | UA/ACT      | Spring 2025 |
 | PHYS 321    | Theoretical Mechanics                    | In-person       | 2             | 139           | UA/ACT      | Fall 2024   |
-| PHYS 382    | Methods in Exp. Physics II<sup>f,g</sup> | In-person       | 2             | 46            | UA/ACT      | Fall 2024   |
-| ENGR 498A   | Senior Design/Capstone<sup>g,h</sup>     | In-person       | 1             | 43            | UA/ACT      | Fall 2024   |
+| PHYS 382    | Methods in Exp. Physics II<sup>g,h</sup> | In-person       | 2             | 46            | UA/ACT      | Fall 2024   |
+| ENGR 498A   | Senior Design/Capstone<sup>h,i</sup>     | In-person       | 1             | 43            | UA/ACT      | Fall 2024   |
 | PHYS 240    | Intro. Electricity & Magnetism           | In-person       | 3             | 203           | UA/ACT      | Spring 2024 |
-| PHYS 381    | Methods in Exp. Physics I<sup>f,g</sup>  | In-person       | 2             | 50            | UA/ACT      | Spring 2024 |
+| PHYS 381    | Methods in Exp. Physics I<sup>g,h</sup>  | In-person       | 2             | 50            | UA/ACT      | Spring 2024 |
 
-<ol type="a" start="5">
-  <li>Recent student course evaluations available upon request.</li>
-  <li>Advanced Physics Laboratory (PHYS 381/382), ACT/HEBUT. Developed full-year experimental physics lab curriculum, advising and guidance for the purchasing of over $14,000 USD (&yen;100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024&ndash;2025).</li>
+<ol type="a" start="6">
+  <li>See the <a href="https://ajsteinmetz.github.io/teaching.html">full teaching record</a>.</li>
+  <li>Advanced Physics Laboratory (PHYS 381/382), ACT/HEBUT. Developed full-year experimental physics lab curriculum, advised on the purchase of over $14,000 USD (&yen;100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024&ndash;2025).</li>
   <li>First time offered at this institution. Designed, developed, and delivered curriculum.</li>
   <li>Senior Design/Capstone (ENGR 498A), ACT/HEBUT. Co-developed a one-semester senior design and career preparation curriculum, and coordinated instruction for 40+ undergraduate students (2024).</li>
 </ol>
@@ -150,18 +146,26 @@ In addition, I have closely collaborated on preparing research and academic talk
 - **Adjunct Courses at PCC (Physics & Astronomy Dept., as Instructor-of-Record):** Intro. Physics I/II (2020&ndash;2021, 2023), The Solar System (2020&ndash;2023), Intro. Electricity & Magnetism (2022)
 - **TA Courses at UA (Dept. of Physics, Dept. of Chemistry & Biochemistry):** Intro. to Scientific Computing (2017), Intro. Electricity & Magnetism Lab (2017), Methods in Exp. Physics I/II (2018&ndash;2019), General Chemistry I (Honors)/II Lab (2019, 2021&ndash;2023), Intro. Mechanics I/II Lab (2020), Intro. Physics I/II Lab (2020)
 
+### Mentoring & Advising
+
+- **Academic/career:** 33 students (31 current)
+  - 31 students, Physics, Applied Physics, and Astrophysics Advisor, GT (2026&ndash;present)
+  - 2 students, Wildcat Mentor Society, UA (2025&ndash;2026)
+- **Research:** 2 students (1 current), GT (2026&ndash;present)
+  - GT PURA Travel Award (1 student), *2nd European Interstellar Symposium*, Venice, Italy (2026)
+- **Faculty:** 1 colleague, Academic Professionals and Lecturers (APL) Mentoring Network, GT (2026&ndash;present)
+
 ### Academic Service & Associations
 
-#### Institutional Committees & Appointments
-- Mentor, Academic Professionals and Lecturers (APL) Mentoring Network, Office of Faculty Professional Development, GT (2026&ndash;present)
-- Member, Academic Faculty Advisory Council (AFAC), College of Science, GT (2026&ndash;present)
+#### Institutional Service
+- Member, Academic Faculty Advisory Council (AFAC), College of Sciences, GT (2026&ndash;present)
 - Member, Academic Program Committee, School of Physics, GT (2026&ndash;present)
 - Member, Undergraduate Advising and Assessment Committee, School of Physics, GT (2026&ndash;present)
-- Associate, Designated Campus Colleague (DCC), Department of Physics, UA (2025&ndash;present)
+- Author, *Career and Education Outcomes for Georgia Tech Physics Graduates*, internal report, School of Physics, GT (2026)
+- Author, *Status and Outlook of PHYS 381/382: Methods in Experimental Physics I/II at ACT/HEBUT*, curricular and equipment proposal ($36,000 requested), UA (2025)
 - Member, Faculty Search Committee(s), Department of Physics, UA (2024&ndash;2025)
 
 #### Professional Service & Membership
-- Mentor, Wildcat Mentor Society, UA (2025&ndash;2026)
 - Fellow, Career Mentoring Fellows Program, APS (2025&ndash;present)
 - Organizer, Undergraduate Journal Club, ACT/HEBUT (2025)
 - Member, American Physical Society (APS) (2025&ndash;present)
@@ -174,10 +178,10 @@ In addition, I have closely collaborated on preparing research and academic talk
 - Sealed Source Protection, UA (2018)
 
 #### Public Outreach
-1. **Steinmetz, A.** (2026, March 25). Accessibility for LaTeX-Based Teaching. [Link](https://ajsteinmetz.github.io/mathematics/2026/03/25/latex-accessibility.html)
-2. **Steinmetz, A.** (2024, November 7). Proving that SU(2) is compact (and other group theory bits). [Link](https://ajsteinmetz.github.io/mathematics/2024/11/07/su2-compactness.html)
-3. **Steinmetz, A.** (2024, October 17). Einstein's mass-energy and kinetic energy. [Link](https://ajsteinmetz.github.io/physics/2024/10/17/kinetic-energy-coefficient.html)
-4. **Steinmetz, A.** (2024, October 16). Can we ever detect the graviton? [Link](https://ajsteinmetz.github.io/physics/2024/10/16/graviton-detector.html)
+- **Steinmetz, A.** From the Big Bang to Your Backyard. *Johns Creek High School Astronomy Club*, Johns Creek, GA, November 11, 2026. Invited talk. [10.5281/zenodo.24146669](https://doi.org/10.5281/zenodo.24146669).
+- Volunteer, Astronomy Club public nights, GT (2026&ndash;present)
+- Faculty representative, College of Sciences Explore Open House, GT (2026)
+- *Persistent Illusion*, blog on physics and mathematics (2024&ndash;present). [Link](https://ajsteinmetz.github.io/).
 
 ### External & Institutional Press
 
@@ -185,7 +189,7 @@ In addition, I have closely collaborated on preparing research and academic talk
 2. Carpineti, A. (2026, December 16). It Is Physically Possible For A Human To Hear The Gravitational Waves Produced By Merging Black Holes, *IFLScience*. [Link](https://www.iflscience.com/it-is-physically-possible-for-a-human-to-hear-the-gravitational-waves-produced-by-merging-black-holes-85457).
 3. Loeb, A. (2026, December 9). How Far from a Black Hole Merger Can a Human Body Sense the Gravitational Waves?, *Medium*. [Link](https://avi-loeb.medium.com/how-far-from-a-black-hole-merger-can-a-human-body-sense-the-gravitational-waves-62aa7f090582).
 4. Sanders, K. (2026, October 17). Get curious at GT Astronomy Club's Public Night, *Technique*. [Link](https://nique.net/life/get-curious-at-gt-astronomy-clubs-public-night-1792276226255).
-5. Vidal, L. C. (2026, April 6). 2026 Frontiers in Science: Advancing Space Exploration, *Georgia Institute of Technology, College of Science*. [Link](https://physics.gatech.edu/news/2026-frontiers-science-advancing-space-exploration-0), [Flickr](https://www.flickr.com/photos/gtsciences/albums/72177720332868366/).
+5. Vidal, L. C. (2026, April 6). 2026 Frontiers in Science: Advancing Space Exploration, *Georgia Institute of Technology, College of Sciences*. [Link](https://physics.gatech.edu/news/2026-frontiers-science-advancing-space-exploration-0), [Flickr](https://www.flickr.com/photos/gtsciences/albums/72177720332868366/).
 6. World Scientific Publishing. (2025, January 9). The International Journal of Modern Physics A (IJMPA) Celebrates 40 Years of Excellence, *LinkedIn*. [Link](https://www.linkedin.com/posts/world-scientific-publishing_the-international-journal-of-modern-physics-activity-7282999555967610880-SJ78).
 7. Hebei University of Technology. (2024, November 20). Cross-College Faculty Forum between Arizona Tech and Hebei University of Technology successfully held \[translated\], *Hebei University of Technology News*. [Link](https://web.archive.org/web/20250628230434/https://hatech.hebut.edu.cn/xw/62ff3dcc665b453898ec92841d45e0ce.htm).
 8. Kong, X. (2024, March 20). Professor Andrew Steinmetz of the University of Arizona Visited the Physics Demonstration and Exploration Laboratory \[translated\], *Physics Experiments at HEBUT, Hebei University of Technology*. [Link](https://web.archive.org/web/20250629152037/https://mp.weixin.qq.com/s?__biz=Mzg4Njg3NjQyMw==&mid=2247484302&idx=1&sn=273f88bc0332d9a34a9fdbee01b196b3&chksm=cf93b3e6f8e43af0b75b832801bbe9e684d258f00c3671e7e625bfccde7c74a387ef9e5a9926&mpshare=1&scene=24&srcid=0320Wt3iZMGOxbLpRBZg9nYA).

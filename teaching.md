@@ -2,7 +2,7 @@
 
 **Key:** GT (Georgia Tech), UA (University of Arizona), ACT (Arizona College of Technology, Hebei University of Technology), PCC (Pima Community College)
 
-### Teaching Record (as Instructor-of-Record)<sup>a</sup> - GT
+### Teaching Record (as Instructor-of-Record) - GT
 
 | Course #    | Course Title             | Delivery Method | # of Sections | # of Students | Semester    |
 |-------------|--------------------------|-----------------|---------------|---------------|-------------|
@@ -12,10 +12,6 @@
 | GT 1000     | First-Year Seminar       | In-person       | 1             | 15            | Fall 2026   |
 | PHYS 2212   | Principles of Physics II | In-person       | 1             | 163           | Spring 2026 |
 
-<ol type="a" start="1">
-  <li>Recent student course evaluations available upon request.</li>
-</ol>
-
 ### Teaching Record (as Instructor-of-Record) - UA/ACT
 
 | Course #  | Course Title                             | Delivery Method | # of Sections | # of Students | Semester    |
@@ -23,13 +19,13 @@
 | PHYS 371  | Quantum Theory                           | In-person       | 1             | 75            | Spring 2025 |
 | PHYS 381  | Methods in Exp. Physics I                | In-person       | 2             | 67            | Spring 2025 |
 | PHYS 321  | Theoretical Mechanics                    | In-person       | 2             | 139           | Fall 2024   |
-| PHYS 382  | Methods in Exp. Physics II<sup>b,c</sup> | In-person       | 2             | 46            | Fall 2024   |
-| ENGR 498A | Senior Design/Capstone<sup>c,d</sup>     | In-person       | 1             | 43            | Fall 2024   |
+| PHYS 382  | Methods in Exp. Physics II<sup>a,b</sup> | In-person       | 2             | 46            | Fall 2024   |
+| ENGR 498A | Senior Design/Capstone<sup>b,c</sup>     | In-person       | 1             | 43            | Fall 2024   |
 | PHYS 240  | Intro. Electricity & Magnetism           | In-person       | 3             | 203           | Spring 2024 |
-| PHYS 381  | Methods in Exp. Physics I<sup>b,c</sup>  | In-person       | 2             | 50            | Spring 2024 |
+| PHYS 381  | Methods in Exp. Physics I<sup>a,b</sup>  | In-person       | 2             | 50            | Spring 2024 |
 
-<ol type="a" start="2">
-  <li>Advanced Physics Laboratory (PHYS 381/382), ACT/HEBUT. Developed full-year experimental physics lab curriculum, advising and guidance for the purchasing of over $14,000 USD (&yen;100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024&ndash;2025).</li>
+<ol type="a" start="1">
+  <li>Advanced Physics Laboratory (PHYS 381/382), ACT/HEBUT. Developed full-year experimental physics lab curriculum, advised on the purchase of over $14,000 USD (&yen;100,000 RMB) in new equipment, and coordinated instruction for 100+ undergraduate students (2024&ndash;2025).</li>
   <li>First time offered at this institution. Designed, developed, and delivered curriculum.</li>
   <li>Senior Design/Capstone (ENGR 498A), ACT/HEBUT. Co-developed a one-semester senior design and career preparation curriculum, and coordinated instruction for 40+ undergraduate students (2024).</li>
 </ol>
