@@ -148,12 +148,13 @@ Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see 
 
 ### Mentoring & Advising
 
-- **Academic/career:** 33 students (31 current)
+- **Academic/career:** 33 students (31 current), 1 colleague
   - 31 students, Physics, Applied Physics, and Astrophysics Advisor, GT (2026&ndash;present)
+  - 1 colleague, Academic Professionals and Lecturers (APL) Mentoring Network, GT (2026&ndash;present)
   - 2 students, Wildcat Mentor Society, UA (2025&ndash;2026)
 - **Research:** 2 students (1 current), GT (2026&ndash;present)
   - GT PURA Travel Award (1 student), *2nd European Interstellar Symposium*, Venice, Italy (2026)
-- **Faculty:** 1 colleague, Academic Professionals and Lecturers (APL) Mentoring Network, GT (2026&ndash;present)
+- **Letters of recommendation:** 11 letters for 7 students and 2 colleagues (2024&ndash;present)
 
 ### Academic Service & Associations
 
