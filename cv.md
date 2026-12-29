@@ -126,7 +126,7 @@ Also co-author of 9 presentations given by collaborators (2022&ndash;2027); see 
 | PHYS 3209   | Electronics I                            | In-person       | 1             | TBD           | GT          | Spring 2027 |
 | PHYS 4321/2 | Advanced Lab I/II                        | In-person       | 2             | 17            | GT          | Fall 2026   |
 | PHYS 4604   | Professional Development                 | In-person       | 1             | 60            | GT          | Fall 2026   |
-| GT 1000     | First-Year Seminar                       | In-person       | 1             | 15            | GT          | Fall 2026   |
+| GT 1000     | First-Year Seminar                       | In-person       | 1             | 16            | GT          | Fall 2026   |
 | PHYS 2212   | Principles of Physics II                 | In-person       | 1             | 163           | GT          | Spring 2026 |
 | PHYS 371    | Quantum Theory                           | In-person       | 1             | 75            | UA/ACT      | Spring 2025 |
 | PHYS 381    | Methods in Exp. Physics I                | In-person       | 2             | 67            | UA/ACT      | Spring 2025 |
